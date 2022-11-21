@@ -16,15 +16,15 @@ Do not distribute the skript without permission! Thanks in advance :)
 * Fully configurable scene titles
 * Plugin like configuration: Configure everything from /plugins/Tutorial folder!
 
-# 3. Dependencies
+# 2. Dependencies
 * Skript v2.6.X
 * Skript-gui vLatest
 * Skript-yaml vLatest
 * SkBee vLates
 
-# 4. Support
+# 3. Support
 Join the discord for resource support.
 * Link: https://discord.gg/FM6RehvA3E
 
-# 5. Buy me a coffee
+# 4. Buy me a coffee
 [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate/?hosted_button_id=JB4NKKD3LEA5N)
