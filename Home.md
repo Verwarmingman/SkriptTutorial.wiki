@@ -20,7 +20,7 @@ Do not distribute the skript without permission! Thanks in advance :)
 * Skript v2.6.X
 * Skript-gui vLatest
 * Skript-yaml vLatest
-* SkBee vLates
+* SkBee vLatest
 
 # 3. Support
 Join the discord for resource support.
